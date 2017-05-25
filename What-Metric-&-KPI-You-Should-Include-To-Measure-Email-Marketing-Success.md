@@ -1,0 +1,16 @@
+Every digital marketer knows the potential of email marketing and how to get the maximum benefit out of it. With the changing scenario of Online marketing, the importance of emails and optimizing them accordingly is amplifying. But with the emergence of email marketing, it’s equally important to track its success. The [Enterprise Email Analytics](https://mailspice.com/) is the best way to track the success of your campaigns. 
+
+But whoever is a newbie in this field, they will always find it a complicated affair. The professionals always run a thorough analysis of the existing campaigns and amend their strategy accordingly, else they will get exacerbate results. 
+The major question is, on what metrics can you judge the success of your email campaigns. Well, there are some KPI that are analysed to predict the effectiveness of your campaign.
+
+**Click Through Rate (CTR):** The maximum number of click you received on your email shows the effectiveness of your email marketing. This is generally the first parameter that every email marketer considers to analyse their campaign. Different email marketing analytics easily let you track the CTR of your email campaign. With each passing day, if your email CTR is elevating, it will be profitable for your business; else you need to work harder. 
+
+**Bounce Rate:** In your email campaign, you always build a user-effective landing page that can drive more sales to your business. But, if your campaign is getting a higher bounce rate, your user dislikes your landing page. Apart from that, even if your campaign experiencesa large number of hard bounce (invalid email, spam emails, etc.) you will never be successful in achieving your target. 
+
+**Growth Rate of Email Subscribers:** As you are offering some unique and quality services to your clients, they will always expect to stay in touch with your online portal. Email subscriptions are the best way to keep in reach. Along with the aim of boosting your sales, your simultaneous target must be to increase the email list.
+
+**Conversion Rate:** Another metrics/KPI to judge the effectiveness of your campaign is the conversion rate. Many of your email campaigns work with the motto to generate leads from the user/customer. The more you drive the user to your sales; the better will be your conversion rate. There are different funnels that you can use to encounter the number of conversions on demographic basis, location basis, etc. This is the parameter that will require a web analytics or email analytics for its judgment.
+
+**Calculated ROI-** At last it’s the ROI that defines the worth of your email marketing campaign. The ROI (Return on Investment) can be calculated with the help of basic formula i.e. the percentage of Profit divided by Total Investment. You should be able to judge the overall ROI you are getting. 
+
+All in all, the more you research; the better will be your strategy. But, with the increased number of unsubscribed users, you are required to get into your planning and find a better way to overwhelm the issue.
